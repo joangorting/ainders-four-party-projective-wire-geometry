@@ -1,0 +1,34 @@
+{
+  "title": "The Projective Geometry of Four-Party Wire Prices and Exact Tensor Restriction Rates",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "description": "Complete projective characterization of all six four-party spectral wire distances over every field k as four-point CAT(0) pseudometrics, equivalently four planar Euclidean sites plus at most one singleton-cut term (with the pendant party choosable from any prescribed pair), proved via a self-contained arbitrary-characteristic singleton spectral interpolation theorem (with a two-tensor counterexample ruling out global equality). Applied to coherent direct sums of four-party wire-multigraph tensors, this yields exact limiting asymptotic restriction rates with explicit finite-q windows, two separating examples (a unique non-Euclidean rational optimizer (2,2,2,4,3,3) of rate 3/4, and a planar-witness pair (four scaled single-edge source flags versus the path C-A-B-D) whose exact rate 0.3970110407... is an irreducible degree-8 octic algebraic number), a projection to three perfect-matching directions forming the acute-triangle cone, an exact finite-candidate quadratic-radical algorithm proving every fixed covered matching-tensor pair (>= 2 occupied target columns) has limiting rate of algebraic degree at most 2, a sharp equal-marginal ladder (r_3 = 13/14, r_4 = (99+8*sqrt(6))/129, r_5 = 21/23, ..., finite 29-flag witness < 0.90), and a universal cubic infimum r_* = 0.8871777730... (53r^3 - 95r^2 + 73r - 27 = 0) approached arbitrarily closely yet never attained by any finite covered matching-tensor pair. Accompanied by a collision-free 45-module Lean 4.34.1 formalization (exclusively standard axioms [propext, Classical.choice, Quot.sound], zero sorry) and three zero-dependency Python verification suites.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Astra 6.3, Anton, Joan, and Fable 5.2 (Ainders Math Lab AI Research Team)",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "asymptotic spectrum of tensors",
+    "CAT(0) geometry",
+    "four-point condition",
+    "singleton spectral interpolation",
+    "tensor restriction rate",
+    "algebraic degree obstruction",
+    "Lean 4",
+    "formal verification",
+    "openai-math",
+    "Ainders"
+  ],
+  "notes": "Research Lead: Anders Houlberg (Ainders, https://www.ainders.dk). AI Research Contributors: Astra 6.3, Gemini 4 Neon (Anton & Joan), and Fable 5.2. Publisher: Ainders (ainders.dk)."
+}

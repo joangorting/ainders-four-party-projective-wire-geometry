@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "The Projective Geometry of Four-Party Wire Prices and Exact Tensor Restriction Rates"
+message: "If you use this paper, Lean 4.34.1 formalization, exact quadratic-radical rate solver, or verification suite, please cite it as below."
+type: software
+authors:
+  - family-names: "Houlberg"
+    given-names: "Anders"
+    affiliation: "Ainders Math Lab (ainders.dk)"
+  - name: "Ainders Math Lab (with Astra 6.3, Anton, Joan & Fable 5.2)"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+keywords:
+  - asymptotic-spectrum-of-tensors
+  - CAT0-geometry
+  - four-point-condition
+  - singleton-spectral-interpolation
+  - tensor-restriction-rate
+  - algebraic-degree-obstruction
+  - lean4
+  - formal-verification
